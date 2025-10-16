@@ -1,23 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import 'bootstrap/dist/css/bootstrap.min.css';
+
+// Las líneas del error están aquí. Asegúrate que sean idénticas a estas:
+import NavigationBar from './components/Navbar';
+import Banner from './components/Banner';
+import Informacion from './components/Informacion';
+import Cotizador from './components/Cotizador';
+import Footer from './components/Footer';
+
+// ... el resto de tu código de App.js ...
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <NavigationBar />
+      <div id="inicio">
+        <Banner />
+      </div>
+      <Informacion />
+      <Cotizador />
+      <Footer />
     </div>
   );
 }
